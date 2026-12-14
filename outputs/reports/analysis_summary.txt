@@ -1,0 +1,26 @@
+ELECTRONIC SCRAP AND RECYCLING RESEARCH
+GOVERNMENT DATA ANALYSIS SUMMARY
+
+NATIONAL E-WASTE ANALYSIS
+Financial years covered: 2020-21 to 2024-25
+Latest reported generation: 1,397,955.59 MT
+Latest reported recycling: 1,159,228.24 MT
+Latest recycling-to-generation ratio: 82.92%
+
+STATE-WISE RECYCLING ANALYSIS
+States/UTs with reported recycling data for 2024-25: 18
+
+STATE-WISE GENERATION ANALYSIS
+States/UTs with reported generation data for 2024-25: 11
+Missing values are treated as unavailable, not zero.
+
+FIELD SURVEY STATUS
+Scrap dealer responses: 0
+Recycler responses: 0
+
+INTERPRETATION AND LIMITATIONS
+National generation and recycling figures are official reported secondary data.
+State-wise recycling figures represent quantities processed by registered recyclers.
+State-wise generation figures cover only the states and years reported in the source.
+The reported recycling-to-generation ratio is not a verified material recovery rate.
+No field survey findings are claimed without actual responses.
